@@ -1,0 +1,152 @@
+/* ==========================================================================
+   BEBINUM RENTAL — RESPONSIVE LAYOUT (responsive.css)
+   Supports Desktop, Laptop, Tablet, Android & iOS Smartphones.
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .world-categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .class-comparison-grid,
+  .class-guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .main-nav,
+  .header-wa-btn {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .advantages-split,
+  .about-contact-grid,
+  .promo-strip-card,
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .advantage-row {
+    border-left: 0;
+  }
+
+  .advantages-banner {
+    min-height: 320px;
+  }
+
+  .promo-highlights-side {
+    border-left: 0;
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding-inline: 18px;
+  }
+
+  .brand-wordmark {
+    font-size: 12px;
+    letter-spacing: 0.16em;
+  }
+
+  .hero-section {
+    min-height: 78dvh;
+  }
+
+  .hero-overlay-gradient {
+    background:
+      linear-gradient(180deg, rgba(36, 14, 25, 0.45) 0%, rgba(36, 14, 25, 0.85) 72%, rgba(36, 14, 25, 0.94) 100%);
+  }
+
+  .world-categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .catalog-grid,
+  .class-comparison-grid,
+  .class-guide-grid,
+  .selected-class-lists,
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-toolbar {
+    padding: 12px;
+  }
+
+  .filter-controls {
+    width: 100%;
+  }
+
+  .select-wrap {
+    flex: 1 1 140px;
+  }
+
+  .select-wrap select {
+    width: 100%;
+  }
+
+  .promo-highlights-side {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-highlight-item {
+    border-right: 0;
+  }
+
+  .promo-highlight-item:last-child {
+    grid-column: span 1;
+  }
+
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .modal-body {
+    padding: 18px;
+  }
+
+  .floating-wa-btn {
+    right: 14px;
+    bottom: 14px;
+    padding: 12px 14px;
+  }
+
+  .floating-wa-text {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .world-categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-actions,
+  .featured-mini-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .catalog-tab {
+    padding: 8px 6px;
+    font-size: 10px;
+    text-align: center;
+  }
+}

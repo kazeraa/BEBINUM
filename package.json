@@ -1,0 +1,16 @@
+{
+  "name": "bebinum-rental",
+  "version": "1.0.0",
+  "description": "BEBINUM RENTAL — Katalog Digital Penyewaan Tenda Camping & Perlengkapan Outdoor",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "preview": "python -m http.server 3000"
+  },
+  "keywords": [
+    "camping",
+    "tent-rental",
+    "outdoor",
+    "bebinum-rental"
+  ],
+  "license": "MIT"
+}
