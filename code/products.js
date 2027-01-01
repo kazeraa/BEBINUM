@@ -209,9 +209,9 @@
     track.innerHTML = featured
       .map(function (item) {
         var saved = isSaved(item.id);
-        var priceText = item.kind === "tent"
-          ? "Mulai " + formatPrice(item.minPrice)
-          : formatPrice(item.minPrice);
+        var priceText = item.minPrice > 0
+          ? (item.kind === "tent" ? "Mulai " + formatPrice(item.minPrice) : formatPrice(item.minPrice))
+          : "Termasuk di Paket VIP";
 
         return (
           '<article class="featured-mini-card">' +
@@ -360,10 +360,13 @@
           ? '<div class="product-class-pills">' +
             item.classes.map(function (c) {
               var active = state.classFilter === c.id;
-              return '<span class="class-pill ' + (active ? "is-highlighted" : "") + '">' + esc(c.name.replace(" Class", "")) + '</span>';
+              return '<span class="class-pill ' + (active ? "is-highlighted" : "") + '">' + esc(c.name) + '</span>';
             }).join("") +
             '</div>'
-          : '<div class="product-class-pills"><span class="class-pill">Perlengkapan Camping &bull; ' + esc(item.unit) + '</span></div>';
+          : '<div class="product-class-pills"><span class="class-pill">' + esc(item.unit) + '</span></div>';
+
+        var priceDisplay = item.minPrice > 0 ? formatPrice(item.minPrice) : "Termasuk Paket VIP";
+        var captionDisplay = item.minPrice > 0 ? (pricePrefix + " / " + durationLabel) : durationLabel;
 
         return (
           '<article class="product-card">' +
@@ -384,9 +387,9 @@
                classPillsHtml +
           '    <div class="product-price-row">' +
           '      <div>' +
-          '        <span class="price-caption">' + esc(pricePrefix) + ' / ' + esc(durationLabel) + '</span>' +
+          '        <span class="price-caption">' + esc(captionDisplay) + '</span>' +
           '      </div>' +
-          '      <span class="price-value">' + esc(formatPrice(item.minPrice)) + '</span>' +
+          '      <span class="price-value">' + esc(priceDisplay) + '</span>' +
           '    </div>' +
           '    <div class="product-actions">' +
           '      <button type="button" class="btn btn-outline-pink" data-detail-id="' + esc(item.id) + '">Lihat Detail</button>' +
@@ -483,7 +486,7 @@
 
       grid.innerHTML = classes
         .map(function (cls, idx) {
-          var featuredClass = idx === 1 || cls.id === "premium";
+          var featuredClass = cls.id === "vip1" || cls.id === "vip2" || cls.id === "piknik-large";
           var equipHtml = (cls.equipmentList || [])
             .map(function (eq) { return "<li>" + esc(eq) + "</li>"; })
             .join("");

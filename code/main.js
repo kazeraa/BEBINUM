@@ -330,6 +330,39 @@
     setText("advantages-desc", adv.description);
     setText("advantages-cta-label", adv.ctaLabel);
 
+    var advantagesCta = document.getElementById("advantages-cta");
+    if (advantagesCta && adv.ctaTarget) advantagesCta.setAttribute("href", adv.ctaTarget);
+
+    // Terms / Ketentuan Sewa
+    var terms = cfg.terms || {};
+    setText("terms-eyebrow", terms.eyebrow);
+    setText("terms-title", terms.title);
+    setText("terms-subtitle", terms.subtitle);
+
+    var termsGrid = document.getElementById("terms-rules-grid");
+    if (termsGrid && Array.isArray(terms.rules)) {
+      termsGrid.innerHTML = terms.rules
+        .map(function (r) {
+          var listItems = (r.details || [])
+            .map(function (d) { return "<li>" + d + "</li>"; })
+            .join("");
+          return (
+            '<article class="term-card">' +
+            '  <span class="term-num">' + r.number + '</span>' +
+            '  <h3 class="term-title">' + r.title + '</h3>' +
+            '  <ul class="term-list">' + listItems + '</ul>' +
+            '</article>'
+          );
+        })
+        .join("");
+    }
+
+    var notesList = document.getElementById("terms-important-list");
+    if (notesList && Array.isArray(terms.importantNotes)) {
+      notesList.innerHTML = terms.importantNotes
+        .map(function (n) { return "<li>" + n + "</li>"; })
+        .join("");
+    }
     var advList = document.getElementById("advantages-list");
     if (advList && Array.isArray(adv.items)) {
       advList.innerHTML = adv.items
@@ -491,7 +524,7 @@
 
     // Active nav highlight on scroll
     var navLinks = Array.prototype.slice.call(document.querySelectorAll(".main-nav .nav-link"));
-    var sectionIds = ["beranda", "katalog", "kelas-sewa", "tentang", "kontak"];
+    var sectionIds = ["beranda", "katalog", "kelas-sewa", "ketentuan", "tentang", "kontak"];
 
     window.addEventListener("scroll", function () {
       var scrollPos = window.scrollY + 130;

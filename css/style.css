@@ -489,8 +489,10 @@ select:focus-visible {
 }
 
 .brand-logo {
-  width: 32px;
-  height: 32px;
+  height: 36px;
+  width: auto;
+  border-radius: 8px;
+  object-fit: contain;
 }
 
 .brand-wordmark {
@@ -1445,6 +1447,98 @@ select:focus-visible {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
+}
+
+/* ==========================================================================
+   7B. KETENTUAN & ATURAN PENYEWAAN RESMI
+   ========================================================================== */
+
+.terms-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.term-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(214, 51, 108, 0.04);
+}
+
+.term-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  color: var(--color-accent-hover);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.term-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.term-list {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.important-notes-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  background: var(--color-secondary);
+  border: 1px solid rgba(214, 51, 108, 0.25);
+  border-radius: var(--radius-md);
+}
+
+.important-notes-label {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-accent-hover);
+}
+
+.important-notes-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.important-notes-list li::before {
+  content: "• ";
+  color: var(--color-accent);
+  font-weight: 700;
 }
 
 .guide-card {

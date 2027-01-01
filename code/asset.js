@@ -2,15 +2,11 @@
  * ============================================================================
  * BEBINUM RENTAL — PUSAT KONFIGURASI WEBSITE (asset.js)
  * ============================================================================
- * Seluruh konten, warna, video intro, kontak Admin WhatsApp, informasi usaha,
- * katalog tenda, kelas penyewaan, harga, spesifikasi, dan perlengkapan camping
- * dikelola terpusat di file ini.
+ * Data resmi disinkronkan dari Katalog Bebinum Rental (Google Drive):
+ * - Harga & Paket Resmi: Paket Basic, Paket VIP 1, Paket VIP 2, Piknik & Party
+ * - Logo, Foto Produk Asli, Ketentuan Sewa, dan Nomor WhatsApp Admin
  *
- * PETUNJUK EDIT UNTUK ADMIN / PEMILIK:
- * 1. Ubah nomor WhatsApp pada `admin.whatsappNumber` (format kode negara, misal 628xxx tanpa +).
- * 2. Ubah video intro pada `intro.videoUrl` (misal "assets/videos/intro.mp4").
- * 3. Sesuaikan harga, durasi, foto, dan spesifikasi setiap produk di bagian `products`.
- * 4. Jangan menghapus struktur kunci utama agar seluruh fitur tetap berjalan normal.
+ * Seluruh informasi dapat diedit langsung melalui file ini.
  */
 
 window.BEBINUM_CONFIG = {
@@ -20,24 +16,28 @@ window.BEBINUM_CONFIG = {
   website: {
     name: "BEBINUM RENTAL",
     shortName: "BEBINUM",
-    tagline: "BUILT FOR THE WILD.",
-    subtitle: "Katalog resmi penyewaan tenda camping & perlengkapan outdoor berkualitas untuk pendakian, family camp, hingga glamping.",
-    description: "BEBINUM RENTAL menyediakan penyewaan tenda camping dan perlengkapan perkemahan terawat dengan pilihan kelas fleksibel dan pemesanan mudah via WhatsApp.",
-    logo: "assets/logos/bebinum-logo.svg",
+    tagline: "NYAMAN • ESTETIK • PRAKTIS",
+    subtitle:
+      "Katalog resmi penyewaan tenda glamping, tenda piknik, dan paket party estetik — pasang di mana saja bebas, khusus Camp Gerbang Raung Paket VIP Free Bongkar Pasang.",
+    description:
+      "BEBINUM RENTAL — Rental tenda glamping, tenda piknik, shelter party, dan layanan dokumentasi di Camp Gerbang Raung & area Banyuwangi sekitarnya.",
+    logo: "assets/logos/bebinum-emblem.png",
+    mascotLogo: "assets/logos/bebinum-mascot.png",
     favicon: "assets/logos/favicon.svg",
     currency: "IDR",
     locale: "id-ID",
-    pricingNote: "* Harga sewa tertera merupakan tarif dasar per durasi paket sesuai konfigurasi Admin dan dapat dikonfirmasi kembali saat pemesanan.",
+    pricingNote:
+      "* Harga sewa belum termasuk tiket masuk camping. Paket VIP & Piknik Party khusus Camp Gerbang Raung sudah Free Bongkar Pasang.",
     colors: {
-      primary: "#d6336c",          // Rose Pink Utama
-      primaryHover: "#b82559",     // Deep Rose Hover
-      secondary: "#fce7ef",        // Soft Blush Pink
-      background: "#fff9fb",       // White-Blush Canvas
-      surface: "#ffffff",          // Crisp Pure White Card/Panel
-      surfaceElevated: "#fff0f5",  // Soft Pink Hover Surface
+      primary: "#d6336c",
+      primaryHover: "#b82559",
+      secondary: "#fce7ef",
+      background: "#fff9fb",
+      surface: "#ffffff",
+      surfaceElevated: "#fff0f5",
       border: "rgba(214, 51, 108, 0.14)",
-      textPrimary: "#23191e",      // Deep Plum Charcoal Text
-      textSecondary: "#6d5962"     // Muted Rose-Slate Text
+      textPrimary: "#23191e",
+      textSecondary: "#6d5962"
     }
   },
 
@@ -53,12 +53,11 @@ window.BEBINUM_CONFIG = {
     videoUrl: "assets/videos/intro.mp4",
     videoType: "video/mp4",
     // Poster & fallback visual saat video belum diunggah atau browser menunda autoplay:
-    posterUrl: "assets/images/hero-camp.jpg",
-    // Durasi fallback otomatis (ms) jika file video belum tersedia di folder assets/videos/
-    fallbackDurationMs: 5500,
-    eyebrow: "CAMPING EQUIPMENT & TENT RENTAL",
+    posterUrl: "assets/images/hero-bebinum.jpg",
+    fallbackDurationMs: 5000,
+    eyebrow: "QUALITY TIME TOGETHER • CAMP GERBANG RAUNG",
     headline: "BEBINUM RENTAL",
-    subheadline: "Siapkan perjalanan alam terbaik Anda dengan tenda dan perlengkapan terkurasi."
+    subheadline: "Happy Glamping bersama kami — Nyaman, Estetik, dan Praktis untuk keluarga & orang tersayang."
   },
 
   /* ------------------------------------------------------------------------
@@ -66,750 +65,1114 @@ window.BEBINUM_CONFIG = {
    * ------------------------------------------------------------------------ */
   admin: {
     name: "Admin BEBINUM RENTAL",
-    // Format internasional tanpa tanda '+' atau spasi:
-    whatsappNumber: "6281234567890",
-    whatsappDisplay: "+62 812-3456-7890",
-    instagramHandle: "@bebinum.rental",
-    instagramUrl: "https://instagram.com/bebinum.rental",
-    email: "admin@bebinumrental.id",
-    address: "Basecamp BEBINUM RENTAL, Jl. Raya Gunung Raung No. 28, Banyuwangi, Jawa Timur",
-    mapsUrl: "https://maps.google.com/?q=Gunung+Raung+Banyuwangi",
-    operatingHours: "Senin – Minggu, 07.00 – 21.00 WIB",
-    serviceInfo: "Melayani konsultasi rute, rekomendasi kapasitas tenda, pengecekan alat sebelum serah terima, dan penjadwalan ambil/antar perlengkapan.",
+    whatsappNumber: "6283114639757",
+    whatsappDisplay: "0831-1463-9757",
+    instagramHandle: "TikTok: Bebinum Rental",
+    instagramUrl: "https://www.tiktok.com/search?q=Bebinum%20Rental",
+    email: "",
+    address: "Camp Gerbang Raung & Area Banyuwangi & Sekitarnya, Jawa Timur (Rental tenda pasang di mana saja bebas)",
+    mapsUrl: "https://maps.google.com/?q=Camp+Gerbang+Raung+Banyuwangi",
+    operatingHours:
+      "Glamping Bermalam: Check-in 14.00 – Check-out 12.00 | Tenda Piknik: 08.00 – 16.00 | Piknik Party: 09.00 – 16.00",
+    serviceInfo:
+      "Booking tempat sesuai keinginan Anda, Admin akan membantu koordinasi ketersediaan tempat dengan pihak Gerbang Raung. Khusus Camp Gerbang Raung Paket VIP & Piknik Party sudah termasuk FREE bongkar pasang.",
     defaultGeneralMessage:
-      "Halo Admin BEBINUM RENTAL!\n\nSaya ingin berkonsultasi mengenai ketersediaan tenda dan perlengkapan camping untuk jadwal keberangkatan saya.\n\nMohon informasinya. Terima kasih."
+      "Halo Admin BEBINUM RENTAL!\n\nSaya ingin menanyakan ketersediaan tenda glamping / paket piknik serta jadwal booking tempat.\n\nMohon informasinya. Terima kasih."
   },
 
   /* ------------------------------------------------------------------------
-   * D. ADDITIONAL ASSETS & HOMEPAGE SECTIONS
+   * D. KETENTUAN & ATURAN PENYEWAAN RESMI (Dari Halaman 2–9 Katalog)
+   * ------------------------------------------------------------------------ */
+  terms: {
+    eyebrow: "SYARAT & KETENTUAN",
+    title: "KETENTUAN BEBINUM RENTAL GLAMPING",
+    subtitle: "Liburan alam menyenangkan bersama keluarga dan orang tercinta.",
+    rules: [
+      {
+        number: "01",
+        title: "Waktu Check-in & Check-out",
+        details: [
+          "Tenda Glamping Bermalam: Check-in jam 14.00, Check-out jam 12.00",
+          "Tenda Piknik (tidak bermalam): Check-in jam 08.00, Check-out jam 16.00",
+          "Piknik Korean Small Party / Bali Party: Check-in jam 09.00, Check-out jam 16.00"
+        ]
+      },
+      {
+        number: "02",
+        title: "Biaya Sewa & Bongkar Pasang",
+        details: [
+          "Khusus Camp Gerbang Raung: Paket VIP & Piknik Party sudah FREE biaya bongkar pasang — tamu tinggal membawa makanan untuk dimasak bersama-sama.",
+          "Paket Basic belum termasuk biaya pasang tenda (rental tenda pasang di mana saja bebas)."
+        ]
+      },
+      {
+        number: "03",
+        title: "Tiket Camping",
+        details: [
+          "Harga sewa tenda BELUM TERMASUK tiket masuk area camping."
+        ]
+      },
+      {
+        number: "04",
+        title: "Booking Tempat",
+        details: [
+          "Booking tempat sesuai yang Anda inginkan, kami akan koordinasi dengan pihak Gerbang Raung untuk ketersediaan tempat."
+        ]
+      }
+    ],
+    importantNotes: [
+      "Segala kerusakan & kehilangan perlengkapan ditanggung penyewa.",
+      "Wajib menjaga kebersihan area tenda dan lingkungan camp.",
+      "No Smoking Area Tenda (dilarang merokok di dalam / area tenda)."
+    ]
+  },
+
+  /* ------------------------------------------------------------------------
+   * E. ADDITIONAL ASSETS & HOMEPAGE SECTIONS
    * ------------------------------------------------------------------------ */
   assets: {
     heroSlides: [
       {
         id: "slide-1",
-        eyebrow: "EXPEDITION & GLAMPING SERIES",
+        eyebrow: "KATALOG TENDA GLAMPING • GERBANG RAUNG",
         title: "BEBINUM\nRENTAL",
-        lead: "BUILT FOR THE WILD.",
-        description: "Sewa tenda dan perlengkapan camping siap pakai — bersih, teruji cuaca ekstrem, dengan pilihan paket kelas sesuai kebutuhan perjalanan Anda.",
+        lead: "NYAMAN • ESTETIK • PRAKTIS",
+        description:
+          "Tenda Family & Glamping estetik muat 2 hingga 12 orang. Tersedia Paket Basic, VIP 1, hingga VIP 2 — khusus Camp Gerbang Raung Paket VIP Free Bongkar Pasang.",
         ctaLabel: "Lihat Katalog",
         ctaTarget: "#katalog",
-        image: "assets/images/hero-camp.jpg",
-        imageAlt: "Suasana camping senja dengan tenda geodesic BEBINUM RENTAL"
+        image: "assets/images/hero-bebinum.jpg",
+        imageAlt: "Suasana Glamping BEBINUM RENTAL"
       },
       {
         id: "slide-2",
-        eyebrow: "KOMFORT DI ALAM TERBUKA",
-        title: "GLAMPING\nCOLLECTION",
-        lead: "RUANG NYAMAN DI BAWAH BINTANG.",
-        description: "Pilihan tenda kanvas luas dan set perlengkapan camp living lengkap untuk keluarga maupun komunitas.",
-        ctaLabel: "Bandingkan Kelas",
-        ctaTarget: "#kelas-sewa",
-        image: "assets/images/tent-glamping.jpg",
-        imageAlt: "Tenda glamping kanvas hangat di malam hari"
+        eyebrow: "SPESIAL MOMENT • PIKNIK & PARTY",
+        title: "PIKNIK &\nSHELTER PARTY",
+        lead: "TEMPAT PIKNIK RASA LIBURAN",
+        description:
+          "Pilihan Tenda Piknik (08.00–16.00), Korean Small Party, Bali Party Set Payung, hingga Shelter Party lengkap dekorasi dan peralatan makan.",
+        ctaLabel: "Lihat Paket Party",
+        ctaTarget: "#katalog",
+        image: "assets/images/hero-glamping-sunset.jpg",
+        imageAlt: "Suasana Glamping Sunset BEBINUM RENTAL"
       },
       {
         id: "slide-3",
-        eyebrow: "ULTRALIGHT & ALPINE READY",
-        title: "ALPINE\nEXPEDITION",
-        lead: "RINGAN, TANGGUH, TAHAN BADAI.",
-        description: "Perlengkapan pendakian teknis dengan material waterproof tinggi dan bobot ringkas untuk jalur gunung.",
-        ctaLabel: "Eksplorasi Tenda",
-        ctaTarget: "#katalog",
-        image: "assets/images/tent-alpine.jpg",
-        imageAlt: "Tenda alpine ultralight di punggungan gunung berbatu"
+        eyebrow: "QUALITY TIME TOGETHER",
+        title: "FULL SET\nSIAP HUNI",
+        lead: "TINGGAL BAWA BAHAN MASAKAN",
+        description:
+          "Paket VIP dilengkapi kasur, bantal, selimut, peralatan masak lengkap, cooler box, magicom, kipas angin, serta free mie instan, air mineral, kopi, dan teh.",
+        ctaLabel: "Bandingkan Paket",
+        ctaTarget: "#kelas-sewa",
+        image: "assets/images/piknik-party-seruni.jpg",
+        imageAlt: "Paket Piknik Party Seruni BEBINUM RENTAL"
       }
     ],
 
-    // 5 Kartu Kategori Utama di Homepage ("EKSPLORASI PERLENGKAPAN")
     worldCategories: [
       {
         number: "01",
-        title: "TENDA CAMPING",
-        subtitle: "Geodesic, Glamping, Alpine",
+        title: "GLAMPING SMALL",
+        subtitle: "Sakura & Seruni (2–4 Orang)",
         filterGroup: "tents",
-        filterCategory: "all",
-        image: "assets/images/tent-glamping.jpg"
+        filterCategory: "Glamping Small (2–4 Orang)",
+        image: "assets/images/tenda-seruni.jpg"
       },
       {
         number: "02",
-        title: "SLEEP & MATRAS",
-        subtitle: "Sleeping Bag, Cot, Matras",
-        filterGroup: "equipment",
-        filterCategory: "Sleeping & Matras",
-        image: "assets/images/gear-sleep.jpg"
+        title: "GLAMPING FAMILY",
+        subtitle: "Tulip, Kenanga, Cempaka, Peony",
+        filterGroup: "tents",
+        filterCategory: "Glamping Family (4–8 Orang)",
+        image: "assets/images/tenda-cempaka.jpg"
       },
       {
         number: "03",
-        title: "CAMP LIVING",
-        subtitle: "Meja & Kursi Lipat",
-        filterGroup: "equipment",
-        filterCategory: "Camp Living",
-        image: "assets/images/gear-living.jpg"
+        title: "BIG FAMILY (8–12P)",
+        subtitle: "Tenda Glamping Big Rose",
+        filterGroup: "tents",
+        filterCategory: "Glamping Big Family (8–12 Orang)",
+        image: "assets/images/tenda-big-rose.jpg"
       },
       {
         number: "04",
-        title: "PENCAHAYAAN",
-        subtitle: "Lampu Tenda & Lentera LED",
-        filterGroup: "equipment",
-        filterCategory: "Pencahayaan",
-        image: "assets/images/gear-lantern.jpg"
+        title: "TENDA PIKNIK",
+        subtitle: "Day Trip (Tidak Bermalam)",
+        filterGroup: "tents",
+        filterCategory: "Tenda Piknik",
+        image: "assets/images/piknik-party-seruni.jpg"
       },
       {
         number: "05",
-        title: "MEMASAK & GEAR",
-        subtitle: "Kompor Portable & Cooking Set",
+        title: "PARTY & DOKUMENTASI",
+        subtitle: "Korean, Bali, Shelter & Foto",
         filterGroup: "equipment",
-        filterCategory: "Memasak & Dapur",
-        image: "assets/images/tent-alpine.jpg"
+        filterCategory: "all",
+        image: "assets/images/piknik-korean.jpg"
       }
     ],
 
-    // Bagian Keunggulan Layanan (Split Banner seperti "ENGINEERED TO PERFORM")
     advantagesSection: {
-      eyebrow: "STANDAR LAYANAN KAMI",
-      title: "DIRANCANG UNTUK\nPERJALANAN NYAMAN",
-      description: "Setiap unit tenda dan perlengkapan BEBINUM RENTAL melalui proses inspeksi, pencucian higienis, dan pelapisan ulang ketahanan air sebelum disewakan kembali.",
-      ctaLabel: "Tentang BEBINUM",
-      ctaTarget: "#tentang",
-      bannerImage: "assets/images/banner-mountain.jpg",
+      eyebrow: "KENAPA BEBINUM RENTAL",
+      title: "NYAMAN, ESTETIK,\nDAN PRAKTIS",
+      description:
+        "Rental tenda pasang di mana saja bebas. Khusus area Camp Gerbang Raung, Paket VIP & Piknik Party sudah termasuk free bongkar pasang dan koordinasi lahan camp.",
+      ctaLabel: "Lihat Ketentuan",
+      ctaTarget: "#ketentuan",
+      bannerImage: "assets/images/hero-glamping-sunset.jpg",
       items: [
         {
           icon: "shield",
-          title: "MATERIAL TERKURASI",
-          description: "Menggunakan tenda dengan rangka kokoh, kain ripstop berkualitas, dan jahitan tersegel rapat."
+          title: "WATERPROOF PU 3000MM & DOUBLE LAYER",
+          description: "Seluruh unit tenda family dilengkapi perlindungan double layer dan ketahanan air PU 3000mm."
         },
         {
-          icon: "weather",
-          title: "SIAP SEGALA CUACA",
-          description: "Perlindungan angin, embun tebal, dan hujan pegunungan dengan inspeksi ketahanan air rutin."
+          icon: "package",
+          title: "FREE BONGKAR PASANG (PAKET VIP)",
+          description: "Khusus Camp Gerbang Raung, Paket VIP & Piknik Party sudah langsung dipasangkan oleh tim."
         },
         {
           icon: "layers",
-          title: "PILIHAN KELAS MODULAR",
-          description: "Dari Basic hingga Exclusive Class, seluruh perlengkapan dapat disesuaikan dengan kebutuhan tim."
+          title: "PERLENGKAPAN SUPER LENGKAP",
+          description: "Kasur, bantal, selimut, cooler box, water container, kompor + grill, hingga magicom & kipas di VIP 2."
         },
         {
           icon: "check",
-          title: "HIGIENIS & SIAP PAKAI",
-          description: "Seluruh sleeping bag, matras, dan inner tenda selalu dibersihkan serta dikeringkan menyeluruh."
+          title: "FREE MIE, AIR MINERAL, COFFEE & TEA",
+          description: "Setiap penyewaan Paket VIP & Tenda Piknik mendapatkan paket konsumsi hangat gratis."
         }
       ]
     },
 
-    // Banner Promo / Konsultasi Bawah
     promoBanner: {
-      image: "assets/images/hero-camp.jpg",
-      eyebrow: "KONSULTASI PERALATAN GRATIS",
-      title: "SIAP BERANGKAT KE ALAM?",
-      description: "Belum yakin memilih kapasitas tenda atau paket kelas yang tepat? Hubungi Admin untuk rekomendasi perlengkapan sesuai destinasi dan jumlah peserta.",
-      ctaLabel: "Chat Admin Sekarang",
+      image: "assets/images/hero-bebinum.jpg",
+      eyebrow: "BOOKING TENDA GLAMPING / PARTY",
+      title: "SIAP QUALITY TIME DI ALAM?",
+      description:
+        "Hubungi Admin Bebinum Rental melalui WhatsApp untuk cek ketersediaan tanggal, koordinasi spot Camp Gerbang Raung, atau request dekorasi acara spesial.",
+      ctaLabel: "Chat Admin 0831-1463-9757",
       highlights: [
         {
           icon: "check-circle",
-          title: "CEK ALAT SEBELUM SEWA",
-          description: "Transparansi kondisi fisik setiap unit"
+          title: "TENDA ESTETIK & BERSIH",
+          description: "Spot foto menarik & nyaman untuk semua acara"
         },
         {
           icon: "clock",
-          title: "RESPON ADMIN CEPAT",
-          description: "Konfirmasi jadwal langsung via WhatsApp"
+          title: "CHECK-IN FLEKSIBEL",
+          description: "Bermalam 14.00–12.00 | Piknik 08.00/09.00–16.00"
         },
         {
           icon: "package",
-          title: "PAKET LENGKAP HEMAT",
-          description: "Bisa sewa satuan atau paket kelas"
+          title: "AMAN & TERPERCAYA",
+          description: "Koordinasi langsung dengan Camp Gerbang Raung"
         }
       ]
     }
   },
 
   /* ------------------------------------------------------------------------
-   * E. ABOUT US CONFIGURATION
+   * F. ABOUT US CONFIGURATION
    * ------------------------------------------------------------------------ */
   about: {
     eyebrow: "TENTANG KAMI",
     title: "BEBINUM RENTAL",
-    profileHeadline: "Partner Penyewaan Perlengkapan Camping Terpercaya.",
+    profileHeadline: "Solusi Glamping, Tenda Piknik & Outdoor Party Estetik di Banyuwangi.",
     profileDescription:
-      "BEBINUM RENTAL hadir untuk memudahkan para pecinta alam, pendaki, keluarga, dan penyelenggara kegiatan outdoor mendapatkan perlengkapan kemah berstandar tinggi tanpa harus membeli dan merawat peralatan mahal sendiri.",
-    missionTitle: "Tujuan & Komitmen Pelayanan",
+      "BEBINUM RENTAL menyediakan berbagai pilihan tenda glamping tipe family berkapasitas 2 hingga 12 orang, tenda piknik siang hari, dekorasi Korean & Bali Picnic Party, Shelter Party, hingga jasa dokumentasi foto & video dokumenter.",
+    missionTitle: "Komitmen Pelayanan Kami",
     commitments: [
-      "Menyediakan unit tenda dan perlengkapan camping yang bersih, kering, tidak berbau, dan lengkap komponennya.",
-      "Memberikan transparansi spesifikasi serta pilihan kelas sewa yang jelas agar penyewa dapat menyesuaikan anggaran.",
-      "Mendukung persiapan perjalanan pelanggan melalui konsultasi ramah dan panduan pemasangan alat oleh Admin."
+      "Menghadirkan pengalaman liburan alam yang nyaman, estetik, dan praktis bagi keluarga, pasangan, maupun rombongan.",
+      "Menyediakan paket lengkap mulai dari Paket Basic hingga Paket VIP 2 sehingga tamu cukup membawa bahan makanan untuk dimasak bersama.",
+      "Membantu koordinasi booking tempat di Camp Gerbang Raung serta layanan pemasangan bebas repot untuk Paket VIP."
     ],
     stats: [
-      { value: "4 Kelas", label: "Paket Sewa Modular" },
-      { value: "100%", label: "Pengecekan Sebelum Serah Terima" },
-      { value: "7 Hari", label: "Operasional Basecamp Setiap Minggu" }
+      { value: "7 Tipe", label: "Unit Tenda Glamping" },
+      { value: "PU 3000mm", label: "Waterproof Double Layer" },
+      { value: "Free Pasang", label: "Paket VIP di Gerbang Raung" }
     ]
   },
 
   /* ------------------------------------------------------------------------
-   * F. RINGKASAN PERBANDINGAN KELAS PENYEWAAN (Global Reference)
+   * G. RINGKASAN PERBANDINGAN KELAS / PAKET PENYEWAAN
    * ------------------------------------------------------------------------ */
   rentalClassGuide: [
     {
       id: "basic",
-      name: "Basic Class",
-      tagline: "Esensial & Praktis",
-      description: "Unit tenda utama lengkap dengan pasak, guyline, dan footprint dasar. Cocok bagi penyewa yang sudah membawa perlengkapan pribadi.",
-      typicalInclusions: ["Unit Tenda Utama + Flysheet", "Frame & Pasak Lengkap", "Footprint / Alas Tenda", "Tas Packing Ringkas"],
-      serviceLevel: "Cek alat standar di basecamp"
+      name: "Paket Basic",
+      tagline: "Tenda + Lampu + Karpet Dalam",
+      description:
+        "Pilihan hemat berisi unit tenda sesuai kapasitas, karpet dalam, dan lampu (plus 2 kursi lipat khusus Big Rose). Belum termasuk biaya pasang tenda.",
+      typicalInclusions: ["Unit Tenda Family", "Karpet Dalam", "Lampu Tenda", "Pasang di mana saja bebas"],
+      serviceLevel: "Belum termasuk biaya pasang tenda"
     },
     {
-      id: "standard",
-      name: "Standard Class",
-      tagline: "Siap Bermalam Nyaman",
-      description: "Paket populer berisi tenda beserta alas tidur matras dan pencahayaan dasar untuk pengalaman berkemah yang praktis.",
-      typicalInclusions: ["Semua item Basic Class", "Matras Spons / Foil sesuai kapasitas", "1x Lampu Tenda LED", "Tali Tambahan & Carabiner"],
-      serviceLevel: "Pengecekan & panduan pasang cepat"
+      id: "vip1",
+      name: "Paket VIP 1",
+      tagline: "Full Set Tidur & Dapur + Bonus",
+      description:
+        "Paket lengkap siap bermalam: kasur (120 atau 160 cm) + bantal + selimut, 2 kursi lipat, 1 meja, cooler box, water container, kompor + alat masak/makan lengkap, dan free mie instan + air mineral + kopi + teh.",
+      typicalInclusions: ["Kasur + Bantal + Selimut", "Set Meja & 2 Kursi Lipat", "Dapur, Grill, Cooler & Water Container", "Free Mie, Air Mineral, Coffee & Tea"],
+      serviceLevel: "FREE Bongkar Pasang (Camp Gerbang Raung)"
     },
     {
-      id: "premium",
-      name: "Premium Class",
-      tagline: "Kenyamanan Maksimal",
-      description: "Kombinasi tenda unggulan dengan sleeping bag hangat, pencahayaan ambient, serta set meja kursi lipat.",
-      typicalInclusions: ["Semua item Standard Class", "Sleeping Bag sesuai kapasitas", "Lentera Ambient + Lampu Gantung", "Set Meja & Kursi Lipat"],
-      serviceLevel: "Prioritas pengecekan + ekstra flysheet"
+      id: "vip2",
+      name: "Paket VIP 2",
+      tagline: "Extra Bed + Meja Masak + Magicom & Kipas",
+      description:
+        "Paket paling mewah dengan upgrade kasur lebih luas (kasur 160 cm atau 2 kasur 160 & 120 cm pada tipe Family), meja masak khusus, Magic Com, dan Kipas Angin.",
+      typicalInclusions: ["Semua item Paket VIP 1", "Upgrade / 2 Kasur (160 & 120 cm)", "Meja Masak + Magic Com", "Kipas Angin + Free Bonus"],
+      serviceLevel: "FREE Bongkar Pasang (Camp Gerbang Raung)"
     },
     {
-      id: "exclusive",
-      name: "Exclusive Class",
-      tagline: "Full Experience Camp",
-      description: "Paket terlengkap siap huni dengan camp cot / matras tebal, set memasak portable, dan fasilitas kenyamanan ekstra.",
-      typicalInclusions: ["Semua item Premium Class", "Matras Tebal / Camp Cot", "Kompor Portable & Cooking Set", "Peralatan Tambahan Sesuai Unit"],
-      serviceLevel: "Layanan prioritas & opsi bantuan setup"
+      id: "piknik",
+      name: "Paket Piknik & Party",
+      tagline: "Day Trip (08.00/09.00 – 16.00) & Event",
+      description:
+        "Untuk acara santai tidak bermalam di Gerbang Raung maupun Banyuwangi: Tenda Piknik Medium/Large, Korean Small Party, Bali Party, atau Shelter Party.",
+      typicalInclusions: ["Dekorasi / Alas & Bantal", "Peralatan Masak / Alat Makan", "Opsi Payung / Shelter Party", "Free Bonus sesuai paket"],
+      serviceLevel: "Praktis & Estetik untuk Acara Spesial"
     }
   ],
 
   /* ------------------------------------------------------------------------
-   * G. PRODUCT CONFIGURATION — TENDA & PERLENGKAPAN CAMPING
-   * Catatan: Seluruh harga, durasi, spesifikasi, dan kelas per produk dapat
-   * diubah secara terpisah sesuai daftar harga resmi BEBINUM RENTAL.
+   * H. PRODUCT CONFIGURATION — DATA RESMI KATALOG BEBINUM RENTAL
    * ------------------------------------------------------------------------ */
   products: {
     tents: [
       {
-        id: "bebinum-geodesic-dome-6p",
-        name: "Bebinum Geodesic Expedition 6P",
-        category: "Tenda Geodesic",
-        capacity: "4 – 6 Orang",
-        capacityMax: 6,
-        badge: "Unggulan",
+        id: "tenda-sakura-small",
+        name: "Tenda Glamping Sakura Small",
+        category: "Glamping Small (2–4 Orang)",
+        capacity: "2 – 4 Orang",
+        capacityMax: 4,
+        badge: "Tipe Family",
         featured: true,
-        image: "assets/images/hero-camp.jpg",
+        image: "assets/images/tenda-sakura.jpg",
         gallery: [
-          { src: "assets/images/hero-camp.jpg", caption: "Tampak eksterior senja dengan pencahayaan hangat" },
-          { src: "assets/images/tent-glamping.jpg", caption: "Ilustrasi ruang interior luas & hangat" },
-          { src: "assets/images/gear-living.jpg", caption: "Kompatibel dengan paket Camp Living" }
+          { src: "assets/images/tenda-sakura.jpg", caption: "Tenda Glamping Sakura Small lengkap kanopi depan" },
+          { src: "assets/images/hero-bebinum.jpg", caption: "Suasana setup glamping Bebinum Rental" }
         ],
-        shortDescription: "Tenda kubah geodesic berkapasitas besar dengan struktur silang kokoh untuk basecamp tim, keluarga, atau grup ekspedisi.",
+        shortDescription:
+          "Tenda Glamping tipe Family ukuran Small untuk 2–4 orang. Tersedia Paket Basic (Rp 200rb) dan Paket VIP 1 lengkap peralatan tidur & masak (Rp 275rb).",
         fullDescription:
-          "Dirancang untuk kestabilan tinggi di area terbuka dan dataran tinggi. Bentuk kubah geodesic mendistribusikan tekanan angin secara merata, dilengkapi ruang vestibul luas untuk menyimpan tas carrier maupun area bersantai.",
+          "Tenda Glamping Sakura Small cocok untuk pasangan atau keluarga kecil (2–4 orang). Check-in pukul 14.00 dan Check-out pukul 12.00. Rental tenda dapat dipasang di mana saja bebas, dan khusus Camp Gerbang Raung Paket VIP mendapatkan Free Bongkar Pasang.",
         specs: {
-          dimensions: "380 x 380 x 210 cm",
-          material: "210T Ripstop Polyester PU Coated + Breathable Mesh Inner",
-          capacity: "4 – 6 Orang Dewasa",
-          frame: "Aluminium Alloy 7001 Cross-Pole System",
-          waterproof: "PU 3000mm (Outer) / PU 5000mm (Alas)",
-          weight: "± 8.6 kg (Packing Set)",
+          dimensions: "Ukuran Small (Tipe Family 2–4 Orang)",
+          material: "Waterproof PU 3000mm",
+          capacity: "2 – 4 Orang (Paket VIP 1: 3–4 Orang)",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
           includedGear: [
-            "Outer & Inner Tent",
-            "Set Frame Aluminium Alloy",
-            "Pasak Besi Heavy-Duty & Guyline Reflektif",
-            "Footprint Pelindung Bawah"
+            "Tenda Double Layer + Flysheet Kanopi",
+            "Karpet Dalam & Lampu (Basic & VIP)"
           ],
           extraFacilities: [
-            "2 Pintu Akses Lebar dengan Sirkulasi Ganda",
-            "Gantungan Lampu Pusat & Kantong Penyimpanan Dinding",
-            "Ruang Vestibul Luas untuk Perlengkapan"
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)",
+            "Harga belum termasuk tiket masuk camping"
           ],
           customSpecs: [
-            { label: "Musim", value: "3–4 Season Basecamp" },
-            { label: "Tinggi Berdiri", value: "210 cm (Nyaman Berdiri di Tengah)" }
+            { label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" },
+            { label: "Area Pasang", value: "Bebas di mana saja (VIP Free Pasang di Gerbang Raung)" }
           ]
         },
         classes: [
           {
             id: "basic",
-            name: "Basic Class",
-            highlight: "Unit Tenda Saja",
-            image: "assets/images/hero-camp.jpg",
-            price: 175000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Unit tenda lengkap + footprint dasar",
+            name: "Paket Basic",
+            highlight: "Belum termasuk pasang",
+            image: "assets/images/tenda-sakura.jpg",
+            price: 200000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda sedang muat 2–4 orang (Belum termasuk biaya pasang tenda)",
             equipmentList: [
-              "1x Unit Tenda Geodesic 6P",
-              "Frame Alloy & Pasak Heavy-Duty",
-              "1x Footprint Alas Bawah"
+              "Tenda sedang muat 2–4 orang",
+              "Lampu tenda",
+              "Karpet dalam"
             ],
-            facilities: ["Pengecekan kelengkapan di basecamp", "Tas packing beroda / duffle"]
+            facilities: [
+              "Belum termasuk biaya pasang tenda",
+              "Pasang di mana saja bebas"
+            ]
           },
           {
-            id: "standard",
-            name: "Standard Class",
-            highlight: "Paling Diminati",
-            image: "assets/images/tent-glamping.jpg",
-            price: 250000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda + 4 Matras + 2 Lampu Tenda",
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Free Bongkar Pasang*",
+            image: "assets/images/tenda-sakura.jpg",
+            price: 275000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Full Set Tidur + Meja Kursi + Dapur Lengkap + Bonus",
             equipmentList: [
-              "Seluruh kelengkapan Basic Class",
-              "4x Matras Camping Foil",
-              "2x Lampu LED Gantung Tenda",
-              "1x Flysheet Tambahan 3x3m"
+              "Tenda sedang muat 3–4 orang + Karpet dalam",
+              "Kasur ukuran 120 + bantal + selimut",
+              "Lampu dalam dan luar",
+              "2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok",
+              "Sendok + garpu + sumpit + Spatula + capit",
+              "Tempat sampah + Sabun cuci piring"
             ],
-            facilities: ["Panduan pemasangan cepat", "Cadangan pasak & tali"]
-          },
-          {
-            id: "premium",
-            name: "Premium Class",
-            highlight: "Lengkap Nyaman",
-            image: "assets/images/gear-living.jpg",
-            price: 360000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda + 4 Sleeping Bag + Meja & 2 Kursi Lipat",
-            equipmentList: [
-              "Seluruh kelengkapan Standard Class",
-              "4x Sleeping Bag Hangat",
-              "1x Meja Lipat Aluminium",
-              "2x Kursi Camping Lipat",
-              "1x Lentera Ambient Warm LED"
-            ],
-            facilities: ["Pembersihan & sanitasi ekstra", "Prioritas jadwal pengambilan"]
-          },
-          {
-            id: "exclusive",
-            name: "Exclusive Class",
-            highlight: "Full Glamping Setup",
-            image: "assets/images/gear-sleep.jpg",
-            price: 490000,
-            duration: "2 Hari 1 Malam",
-            specs: "Full Set 6 Orang + Kompor + Cooking Set + Self-Inflating Pad",
-            equipmentList: [
-              "Seluruh kelengkapan Premium Class (upgrade 6 orang)",
-              "2x Self-Inflating Mattress Tebal",
-              "1x Kompor Portable + 2 Tabung Gas",
-              "1x Cooking Set Nesting Lengkap",
-              "2x Lentera Ambient + Power Lamp"
-            ],
-            facilities: ["Konsultasi layout camp", "Garansi tukar unit sebelum berangkat"]
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
           }
         ]
       },
       {
-        id: "bebinum-bell-glamping-5p",
-        name: "Bebinum Canvas Bell Glamping 5P",
-        category: "Tenda Glamping",
-        capacity: "3 – 5 Orang",
-        capacityMax: 5,
-        badge: "Populer",
-        featured: true,
-        image: "assets/images/tent-glamping.jpg",
-        gallery: [
-          { src: "assets/images/tent-glamping.jpg", caption: "Siluet ikonik tenda Bell Kanvas hangat" },
-          { src: "assets/images/hero-camp.jpg", caption: "Suasana camp malam hari" },
-          { src: "assets/images/gear-sleep.jpg", caption: "Opsi perlengkapan tidur kelas premium" }
-        ],
-        shortDescription: "Tenda bell kanvas bernuansa alami dengan plafon tinggi, sirkulasi udara sejuk, dan atmosfer glamping estetik.",
-        fullDescription:
-          "Pilihan favorit untuk family camp, acara komunitas, dan glamping santai. Material cotton-canvas breathable mengurangi kondensasi malam hari sekaligus menjaga interior tetap hangat dan estetik.",
-        specs: {
-          dimensions: "400 x 400 x 250 cm",
-          material: "285gsm Water-Repellent Cotton Canvas + Heavy PVC Groundsheet",
-          capacity: "3 – 5 Orang",
-          frame: "Galvanized Steel Center Pole & A-Frame Door Pole",
-          waterproof: "Water-Repellent Canvas + Zip-in Waterproof Tub Floor",
-          weight: "± 19.5 kg",
-          includedGear: [
-            "Tenda Bell Kanvas 4m",
-            "Tiang Utama Tengah & Tiang Pintu",
-            "Set Pasak Tanah & Tali Angin"
-          ],
-          extraFacilities: [
-            "4 Jendela Jaring Anti-Nyamuk",
-            "Zip-in Groundsheet Bisa Dibuka Penuh",
-            "Ventilasi Puncak Kerucut"
-          ],
-          customSpecs: [
-            { label: "Estetika", value: "Cocok untuk Event & Glamping" },
-            { label: "Akses Kendaraan", value: "Direkomendasikan dekat area parkir" }
-          ]
-        },
-        classes: [
-          {
-            id: "basic",
-            name: "Basic Class",
-            highlight: "Tenda Kanvas Utama",
-            image: "assets/images/tent-glamping.jpg",
-            price: 225000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Unit Tenda Bell 4m + Groundsheet + Pasak",
-            equipmentList: [
-              "1x Tenda Bell Kanvas 4 Meter",
-              "Tiang Tengah, Tiang Pintu & Set Pasak",
-              "1x Alas Terpal Pelindung Dasar"
-            ],
-            facilities: ["Panduan mendirikan tenda Bell"]
-          },
-          {
-            id: "standard",
-            name: "Standard Class",
-            highlight: "Rekomendasi Keluarga",
-            image: "assets/images/gear-lantern.jpg",
-            price: 310000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda Bell + 4 Matras + 2 Lentera Ambient",
-            equipmentList: [
-              "Seluruh kelengkapan Basic Class",
-              "4x Matras Nyaman + Karpet Alas Tengah",
-              "2x Lentera Warm Ambient LED"
-            ],
-            facilities: ["Karpet alas area dalam", "Pengecekan kondisi kanvas"]
-          },
-          {
-            id: "premium",
-            name: "Premium Class",
-            highlight: "Estetik Lengkap",
-            image: "assets/images/gear-living.jpg",
-            price: 430000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda Bell + Sleeping Bag + Set Meja Kursi Luar",
-            equipmentList: [
-              "Seluruh kelengkapan Standard Class",
-              "4x Sleeping Bag Tebal",
-              "1x Meja Lipat Kayu/Hitam + 2 Kursi",
-              "1x Lampu String Warm Estetik"
-            ],
-            facilities: ["Set dekorasi pencahayaan hangat"]
-          },
-          {
-            id: "exclusive",
-            name: "Exclusive Class",
-            highlight: "Luxury Glamping",
-            image: "assets/images/gear-sleep.jpg",
-            price: 580000,
-            duration: "2 Hari 1 Malam",
-            specs: "Full Kasur Angin / Cot + Set Masak + Meja 4 Kursi",
-            equipmentList: [
-              "Seluruh kelengkapan Premium Class",
-              "4x Matras Self-Inflating Tebal / Camp Cot",
-              "4x Kursi Camping & Meja Besar",
-              "1x Kompor Portable & Ketel + Set Alat Masak"
-            ],
-            facilities: ["Prioritas unit terbaik", "Opsi bantuan setup area sekitar*"]
-          }
-        ]
-      },
-      {
-        id: "bebinum-alpine-pro-2p",
-        name: "Bebinum Alpine Storm 2P",
-        category: "Tenda Ultralight",
-        capacity: "2 Orang",
-        capacityMax: 2,
-        badge: "Rekomendasi",
-        featured: true,
-        image: "assets/images/tent-alpine.jpg",
-        gallery: [
-          { src: "assets/images/tent-alpine.jpg", caption: "Tenda alpine 2P di medan berbatu gunung" },
-          { src: "assets/images/banner-mountain.jpg", caption: "Teruji untuk jalur pegunungan berangin" }
-        ],
-        shortDescription: "Tenda trekking 2 orang berbobot ringan dengan profil aerodinamis rendah untuk pendakian gunung dan summit camp.",
-        fullDescription:
-          "Dirancang bagi pendaki yang mengutamakan rasio bobot dan ketahanan angin. Material siliconized nylon dengan frame aluminium fleksibel membuat pemasangan cepat bahkan di lahan perkemahan sempit.",
-        specs: {
-          dimensions: "215 x 135 x 105 cm",
-          material: "20D Siliconized Ripstop Nylon",
-          capacity: "2 Orang Dewasa + Vestibul Carrier",
-          frame: "Aluminium Alloy 7001 Ø 8.5mm",
-          waterproof: "PU 4000mm (Full Seam-Sealed)",
-          weight: "± 1.95 kg",
-          includedGear: [
-            "Inner & Outer Ultralight",
-            "Frame Aluminium + Repair Sleeve",
-            "10x Pasak Aluminium Y-Peg",
-            "Footprint Ultralight"
-          ],
-          extraFacilities: [
-            "2 Vestibul Samping untuk Sepatu & Carrier",
-            "Ventilasi Anti-Kondensasi Atas",
-            "Reflective Guyline Malam Hari"
-          ],
-          customSpecs: [
-            { label: "Packing Size", value: "42 x 14 cm (Masuk Carrier 45L+)" }
-          ]
-        },
-        classes: [
-          {
-            id: "basic",
-            name: "Basic Class",
-            highlight: "Ultralight Ringkas",
-            image: "assets/images/tent-alpine.jpg",
-            price: 65000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Unit Tenda Alpine 2P + Footprint + Y-Peg",
-            equipmentList: [
-              "1x Tenda Alpine Storm 2P",
-              "Footprint Ultralight",
-              "Pasak Aluminium Y-Peg"
-            ],
-            facilities: ["Bobot ringkas siap masuk carrier"]
-          },
-          {
-            id: "standard",
-            name: "Standard Class",
-            highlight: "Paket Pendaki",
-            image: "assets/images/gear-sleep.jpg",
-            price: 105000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda 2P + 2 Matras + 1 Lampu Tenda",
-            equipmentList: [
-              "Seluruh kelengkapan Basic Class",
-              "2x Matras Spons / Foil Lipat",
-              "1x Lampu Tenda LED Compact"
-            ],
-            facilities: ["Drybag pembungkus tambahan"]
-          },
-          {
-            id: "premium",
-            name: "Premium Class",
-            highlight: "Siap Summit",
-            image: "assets/images/gear-sleep.jpg",
-            price: 155000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda 2P + 2 Sleeping Bag Bulu/Polar + Kompor Ultralight",
-            equipmentList: [
-              "Seluruh kelengkapan Standard Class",
-              "2x Sleeping Bag Mummy Ringan",
-              "1x Kompor Mini Lipat + Nesting 2 Orang"
-            ],
-            facilities: ["Pengecekan sleting & seam seal"]
-          }
-        ]
-      },
-      {
-        id: "bebinum-ridge-dome-4p",
-        name: "Bebinum Ridge Pro 4P",
-        category: "Tenda Keluarga",
-        capacity: "3 – 4 Orang",
+        id: "tenda-seruni-small",
+        name: "Tenda Glamping Seruni Small",
+        category: "Glamping Small (2–4 Orang)",
+        capacity: "2 – 4 Orang",
         capacityMax: 4,
         badge: "Populer",
         featured: true,
-        image: "assets/images/tent-alpine.jpg",
+        image: "assets/images/tenda-seruni.jpg",
         gallery: [
-          { src: "assets/images/tent-alpine.jpg", caption: "Tampak samping desain aerodinamis" },
-          { src: "assets/images/hero-camp.jpg", caption: "Suasana camp kelompok 4 orang" }
+          { src: "assets/images/tenda-seruni.jpg", caption: "Tenda Glamping Seruni Small dengan teras luas" },
+          { src: "assets/images/piknik-party-seruni.jpg", caption: "Inspirasi setup Piknik Party dengan unit Seruni" }
         ],
-        shortDescription: "Tenda serbaguna 4 orang berkonstruksi double-layer dengan teras depan luas untuk camp ceria maupun pendakian santai.",
+        shortDescription:
+          "Tenda Glamping Seruni ukuran Small (2–4 orang) bernuansa estetik hangat. Tersedia pilihan Paket Basic, VIP 1, hingga VIP 2 dengan Magic Com & Kipas Angin.",
         fullDescription:
-          "Keseimbangan ideal antara ruang gerak lega, bobot yang masih nyaman dibawa, dan perlindungan hujan lebat. Cocok untuk kelompok 3–4 orang di bumi perkemahan maupun pos pendakian.",
+          "Salah satu unit favorit Bebinum Rental untuk 2–4 orang. Dilengkapi kanopi teras estetik untuk bersantai, memasak, dan menikmati suasana pinus Gerbang Raung. Tersedia hingga Paket VIP 2 dengan kasur ukuran 160 cm, meja masak, Magic Com, dan kipas angin.",
         specs: {
-          dimensions: "240 x 210 x 140 cm + Teras 80 cm",
-          material: "190T Polyester PU Coated + B3 No-See-Um Mesh",
-          capacity: "3 – 4 Orang",
-          frame: "Aluminium Alloy / Fiberglass Reinforced (sesuai stok unit)",
+          dimensions: "Ukuran Small (Tipe Family 2–4 Orang)",
+          material: "Waterproof PU 3000mm",
+          capacity: "2 – 4 Orang (Paket VIP: 3–4 Orang)",
+          frame: "Double Layer Construction",
           waterproof: "PU 3000mm",
-          weight: "± 4.2 kg",
+          weight: null,
           includedGear: [
-            "Outer Flysheet + Inner Room",
-            "Set Frame Utama & Frame Teras",
-            "Pasak & Tali Pengencang",
-            "Alas Terpal Dasar"
+            "Unit Tenda Glamping Seruni + Kanopi Teras",
+            "Karpet Dalam & Pencahayaan"
           ],
           extraFacilities: [
-            "Teras Depan untuk Memasak Saat Hujan",
-            "Saku Organizer 4 Sisi"
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP 1 & VIP 2)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)",
+            "Tersedia juga versi Tenda Piknik (siang) & Piknik Party Seruni"
           ],
           customSpecs: [
-            { label: "Pintu", value: "2 Pintu Depan & Belakang" }
+            { label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" }
           ]
         },
         classes: [
           {
             id: "basic",
-            name: "Basic Class",
-            highlight: "Hemat",
-            image: "assets/images/tent-alpine.jpg",
-            price: 90000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Unit Tenda 4P + Alas Dasar",
-            equipmentList: ["1x Tenda Ridge Pro 4P", "Set Frame, Pasak & Alas Dasar"],
-            facilities: ["Siap pakai & bersih"]
+            name: "Paket Basic",
+            highlight: "Belum termasuk pasang",
+            image: "assets/images/tenda-seruni.jpg",
+            price: 200000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda sedang muat 2–4 orang (Belum termasuk biaya pasang tenda)",
+            equipmentList: [
+              "Tenda sedang muat 2–4 orang",
+              "Lampu tenda",
+              "Karpet dalam"
+            ],
+            facilities: ["Belum termasuk biaya pasang tenda"]
           },
           {
-            id: "standard",
-            name: "Standard Class",
-            highlight: "Favorit Grup",
-            image: "assets/images/gear-lantern.jpg",
-            price: 145000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda 4P + 4 Matras + Lampu Tenda",
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Lengkap + Bonus",
+            image: "assets/images/tenda-seruni.jpg",
+            price: 375000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Kasur 120 + Bantal Selimut + Full Dapur & Meja Kursi",
             equipmentList: [
-              "Seluruh kelengkapan Basic Class",
-              "4x Matras Camping",
-              "1x Lampu LED Tenda"
+              "Tenda sedang muat 3–4 orang + Karpet dalam",
+              "Kasur ukuran 120 + bantal + selimut",
+              "Lampu dalam dan luar + 2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok + Sendok, garpu, sumpit",
+              "Spatula + capit + Tempat sampah + Sabun cuci piring"
             ],
-            facilities: ["Bonus tali jemuran camp"]
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
           },
           {
-            id: "premium",
-            name: "Premium Class",
-            highlight: "Lengkap 4 Orang",
-            image: "assets/images/gear-living.jpg",
-            price: 225000,
-            duration: "24 Jam (1 Malam)",
-            specs: "Tenda 4P + 4 Sleeping Bag + Meja & 2 Kursi + Kompor",
+            id: "vip2",
+            name: "Paket VIP 2",
+            highlight: "Kasur 160 + Magicom + Kipas",
+            image: "assets/images/piknik-party-seruni.jpg",
+            price: 475000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Upgrade Kasur 160 + Meja Masak + Magic Com + Kipas Angin",
             equipmentList: [
-              "Seluruh kelengkapan Standard Class",
-              "4x Sleeping Bag",
-              "1x Meja Lipat + 2 Kursi Lipat",
-              "1x Kompor Portable"
+              "Seluruh kelengkapan Paket VIP 1",
+              "Upgrade Kasur ukuran 160 + bantal + selimut",
+              "Meja masak khusus",
+              "Magic Com (penanak nasi)",
+              "Kipas angin"
             ],
-            facilities: ["Peralatan masak ringkas"]
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          }
+        ]
+      },
+      {
+        id: "tenda-tulip-mp2",
+        name: "Tenda Glamping Tulip MP2",
+        category: "Glamping Family (4–8 Orang)",
+        capacity: "4 – 6 Orang (maks. 6–8)",
+        capacityMax: 8,
+        badge: "Unggulan",
+        featured: true,
+        image: "assets/images/tenda-tulip.jpg",
+        gallery: [
+          { src: "assets/images/tenda-tulip.jpg", caption: "Tenda Glamping Tulip MP2 kapasitas family" },
+          { src: "assets/images/hero-glamping-sunset.jpg", caption: "Suasana camp keluarga" }
+        ],
+        shortDescription:
+          "Tenda Glamping Family kapasitas 4–6 orang (hingga 6–8 orang) dengan ruang lega, tersedia Paket Basic, VIP 1, dan VIP 2 (2 Kasur).",
+        fullDescription:
+          "Tenda Glamping Tulip MP2 hadir untuk rombongan kecil atau keluarga dengan ruang tidur lebih lega dan teras luas. Pada Paket VIP 2 tersedia 2 buah kasur (ukuran 160 dan 120 cm) lengkap dengan meja masak, Magic Com, dan kipas angin.",
+        specs: {
+          dimensions: "Tipe Family MP2 (4–6 Orang / Kapasitas 6–8 Person)",
+          material: "Waterproof PU 3000mm",
+          capacity: "4 – 6 Orang (maks. 6–8 Orang)",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
+          includedGear: [
+            "Unit Tenda Family Tulip MP2 + Kanopi Depan",
+            "Karpet Dalam & Lampu"
+          ],
+          extraFacilities: [
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP 1 & VIP 2)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)"
+          ],
+          customSpecs: [
+            { label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" }
+          ]
+        },
+        classes: [
+          {
+            id: "basic",
+            name: "Paket Basic",
+            highlight: "Belum termasuk pasang",
+            image: "assets/images/tenda-tulip.jpg",
+            price: 300000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda Family muat 4–6 orang (Belum termasuk biaya pasang)",
+            equipmentList: [
+              "Tenda Family muat 4–6 orang",
+              "Lampu tenda",
+              "Karpet dalam"
+            ],
+            facilities: ["Belum termasuk biaya pasang tenda"]
           },
           {
-            id: "exclusive",
-            name: "Exclusive Class",
-            highlight: "All-In 2 Hari 1 Malam",
-            image: "assets/images/gear-sleep.jpg",
-            price: 320000,
-            duration: "2 Hari 1 Malam",
-            specs: "Full Paket 4 Orang + 4 Kursi + Cooking Set + Lentera",
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Kasur 160 + Full Set",
+            image: "assets/images/tenda-tulip.jpg",
+            price: 450000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Kasur 160 + Bantal Selimut + Full Dapur & Meja Kursi",
             equipmentList: [
-              "Seluruh kelengkapan Premium Class",
-              "Upgrade 4x Kursi Camping",
-              "1x Full Cooking Set & Ketel",
-              "2x Lentera Ambient LED"
+              "Tenda Family muat 4–6 orang + Karpet dalam",
+              "Kasur ukuran 160 + bantal + selimut",
+              "Lampu dalam dan luar + 2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok + Sendok, garpu, sumpit",
+              "Spatula + capit + Tempat sampah + Sabun cuci piring"
             ],
-            facilities: ["Durasi sewa lebih panjang", "Layanan prioritas admin"]
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          },
+          {
+            id: "vip2",
+            name: "Paket VIP 2",
+            highlight: "2 Kasur (160 & 120)",
+            image: "assets/images/tenda-tulip.jpg",
+            price: 550000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "2 Kasur (160 & 120) + Meja Masak + Magic Com + Kipas Angin",
+            equipmentList: [
+              "Seluruh kelengkapan Paket VIP 1",
+              "Upgrade 2 Kasur ukuran 160 dan 120 + bantal + selimut",
+              "Meja masak khusus",
+              "Magic Com + Kipas angin"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          }
+        ]
+      },
+      {
+        id: "tenda-kenanga-mp1",
+        name: "Tenda Glamping Kenanga MP1",
+        category: "Glamping Family (4–8 Orang)",
+        capacity: "6 – 8 Orang",
+        capacityMax: 8,
+        badge: "Rekomendasi",
+        featured: true,
+        image: "assets/images/tenda-kenanga.jpg",
+        gallery: [
+          { src: "assets/images/tenda-kenanga.jpg", caption: "Tenda Glamping Kenanga MP1 kapasitas 6–8 orang" }
+        ],
+        shortDescription:
+          "Tenda Family berkapasitas 6–8 orang dengan kanopi super lebar di bagian depan. Pilihan Paket Basic (Rp 300rb), VIP 1 (Rp 500rb), dan VIP 2 (Rp 600rb).",
+        fullDescription:
+          "Tenda Glamping Kenanga MP1 ideal untuk keluarga besar maupun gathering sahabat 6–8 orang. Kanopi lebar memberikan area bersantai dan makan bersama yang teduh di depan tenda.",
+        specs: {
+          dimensions: "Tipe Family MP1 (6–8 Orang)",
+          material: "Waterproof PU 3000mm",
+          capacity: "6 – 8 Orang",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
+          includedGear: ["Unit Tenda Family Kenanga MP1", "Karpet Dalam & Lampu"],
+          extraFacilities: [
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)"
+          ],
+          customSpecs: [{ label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" }]
+        },
+        classes: [
+          {
+            id: "basic",
+            name: "Paket Basic",
+            highlight: "Belum termasuk pasang",
+            image: "assets/images/tenda-kenanga.jpg",
+            price: 300000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda Family muat 6–8 orang (Belum termasuk biaya pasang)",
+            equipmentList: ["Tenda Family muat 6–8 orang", "Lampu", "Karpet dalam"],
+            facilities: ["Belum termasuk biaya pasang tenda"]
+          },
+          {
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Kasur 160 + Full Set",
+            image: "assets/images/tenda-kenanga.jpg",
+            price: 500000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Kasur 160 + Bantal Selimut + Peralatan Dapur & Makan Lengkap",
+            equipmentList: [
+              "Tenda Family muat 6–8 orang + Karpet dalam",
+              "Kasur ukuran 160 + bantal + selimut",
+              "Lampu dalam dan luar + 2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok + Sendok, garpu, sumpit",
+              "Spatula + capit + Tempat sampah + Sabun cuci piring"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          },
+          {
+            id: "vip2",
+            name: "Paket VIP 2",
+            highlight: "2 Kasur + Magicom + Kipas",
+            image: "assets/images/tenda-kenanga.jpg",
+            price: 600000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "2 Kasur (160 & 120) + Meja Masak + Magic Com + Kipas Angin",
+            equipmentList: [
+              "Seluruh kelengkapan Paket VIP 1",
+              "Upgrade 2 Kasur ukuran 160 dan 120 + bantal + selimut",
+              "Meja masak + Magic Com + Kipas angin"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          }
+        ]
+      },
+      {
+        id: "tenda-cempaka",
+        name: "Tenda Glamping Cempaka",
+        category: "Glamping Family (4–8 Orang)",
+        capacity: "6 – 8 Orang",
+        capacityMax: 8,
+        badge: "Unggulan",
+        featured: true,
+        image: "assets/images/tenda-cempaka.jpg",
+        gallery: [
+          { src: "assets/images/tenda-cempaka.jpg", caption: "Tenda Glamping Cempaka warna krem natural" }
+        ],
+        shortDescription:
+          "Tenda Glamping Cempaka warna krem natural berjendela besar untuk 6–8 orang. Tersedia Paket Basic (Rp 300rb), VIP 1 (Rp 500rb), dan VIP 2 (Rp 600rb).",
+        fullDescription:
+          "Tenda Glamping Cempaka menawarkan jendela sirkulasi udara ekstra lebar dan area teras teduh yang estetik. Cocok untuk glamping keluarga 6–8 orang maupun sesi foto estetik bersama orang tercinta.",
+        specs: {
+          dimensions: "Tipe Family Cempaka (6–8 Orang)",
+          material: "Waterproof PU 3000mm",
+          capacity: "6 – 8 Orang",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
+          includedGear: ["Unit Tenda Family Cempaka", "Karpet Dalam & Lampu"],
+          extraFacilities: [
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)"
+          ],
+          customSpecs: [{ label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" }]
+        },
+        classes: [
+          {
+            id: "basic",
+            name: "Paket Basic",
+            highlight: "Belum termasuk pasang",
+            image: "assets/images/tenda-cempaka.jpg",
+            price: 300000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda Family muat 6–8 orang (Belum termasuk biaya pasang)",
+            equipmentList: ["Tenda Family muat 6–8 orang", "Lampu", "Karpet dalam"],
+            facilities: ["Belum termasuk biaya pasang tenda"]
+          },
+          {
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Kasur 160 + Full Set",
+            image: "assets/images/tenda-cempaka.jpg",
+            price: 500000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Kasur 160 + Bantal Selimut + Full Dapur & Meja Kursi",
+            equipmentList: [
+              "Tenda Family muat 6–8 orang + Karpet dalam",
+              "Kasur ukuran 160 + bantal + selimut",
+              "Lampu dalam dan luar + 2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok + Sendok, garpu, sumpit",
+              "Spatula + capit + Tempat sampah + Sabun cuci piring"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          },
+          {
+            id: "vip2",
+            name: "Paket VIP 2",
+            highlight: "2 Kasur + Magicom + Kipas",
+            image: "assets/images/tenda-cempaka.jpg",
+            price: 600000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "2 Kasur (160 & 120) + Meja Masak + Magic Com + Kipas Angin",
+            equipmentList: [
+              "Seluruh kelengkapan Paket VIP 1",
+              "Upgrade 2 Kasur ukuran 160 dan 120 + bantal + selimut",
+              "Meja masak + Magic Com + Kipas angin"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          }
+        ]
+      },
+      {
+        id: "tenda-peony",
+        name: "Tenda Glamping Peony",
+        category: "Glamping Family (4–8 Orang)",
+        capacity: "6 – 8 Orang",
+        capacityMax: 8,
+        badge: "Populer",
+        featured: true,
+        image: "assets/images/tenda-peony.jpg",
+        gallery: [
+          { src: "assets/images/tenda-peony.jpg", caption: "Tenda Glamping Peony dengan desain bright aesthetic" }
+        ],
+        shortDescription:
+          "Tenda Glamping Peony bernuansa cerah estetik untuk 6–8 orang. Tersedia Paket Basic (Rp 300rb), VIP 1 (Rp 500rb), dan VIP 2 (Rp 600rb).",
+        fullDescription:
+          "Tenda Glamping Peony tampil elegan dengan warna sand-cream lembut dan ruang kabin tinggi untuk kenyamanan maksimal 6–8 orang.",
+        specs: {
+          dimensions: "Tipe Family Peony (6–8 Orang)",
+          material: "Waterproof PU 3000mm",
+          capacity: "6 – 8 Orang",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
+          includedGear: ["Unit Tenda Family Peony", "Karpet Dalam & Lampu"],
+          extraFacilities: [
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)"
+          ],
+          customSpecs: [{ label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" }]
+        },
+        classes: [
+          {
+            id: "basic",
+            name: "Paket Basic",
+            highlight: "Belum termasuk pasang",
+            image: "assets/images/tenda-peony.jpg",
+            price: 300000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda Family muat 6–8 orang (Belum termasuk biaya pasang)",
+            equipmentList: ["Tenda Family muat 6–8 orang", "Lampu", "Karpet dalam"],
+            facilities: ["Belum termasuk biaya pasang tenda"]
+          },
+          {
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Kasur 160 + Full Set",
+            image: "assets/images/tenda-peony.jpg",
+            price: 500000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Kasur 160 + Bantal Selimut + Full Dapur & Meja Kursi",
+            equipmentList: [
+              "Tenda Family muat 6–8 orang + Karpet dalam",
+              "Kasur ukuran 160 + bantal + selimut",
+              "Lampu dalam dan luar + 2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok + Sendok, garpu, sumpit",
+              "Spatula + capit + Tempat sampah + Sabun cuci piring"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          },
+          {
+            id: "vip2",
+            name: "Paket VIP 2",
+            highlight: "2 Kasur + Magicom + Kipas",
+            image: "assets/images/tenda-peony.jpg",
+            price: 600000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "2 Kasur (160 & 120) + Meja Masak + Magic Com + Kipas Angin",
+            equipmentList: [
+              "Seluruh kelengkapan Paket VIP 1",
+              "Upgrade 2 Kasur ukuran 160 dan 120 + bantal + selimut",
+              "Meja masak + Magic Com + Kipas angin"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          }
+        ]
+      },
+      {
+        id: "tenda-big-rose",
+        name: "Tenda Glamping Big Rose",
+        category: "Glamping Big Family (8–12 Orang)",
+        capacity: "8 – 12 Orang",
+        capacityMax: 12,
+        badge: "Kapasitas Terbesar",
+        featured: true,
+        image: "assets/images/tenda-big-rose.jpg",
+        gallery: [
+          { src: "assets/images/tenda-big-rose.jpg", caption: "Tenda Glamping Big Rose kapasitas 8–12 orang" }
+        ],
+        shortDescription:
+          "Tenda Family berkapasitas besar untuk 8–12 orang! Paket Basic sudah termasuk 2 kursi lipat (Rp 250rb), VIP 1 (Rp 600rb), dan VIP 2 (Rp 700rb).",
+        fullDescription:
+          "Pilihan terbaik untuk keluarga besar, reuni, atau rombongan hingga 12 orang. Uniknya, bahkan Paket Basic pada Big Rose sudah termasuk karpet dalam, lampu, serta 2 kursi lipat.",
+        specs: {
+          dimensions: "Tipe Big Family (8–12 Orang)",
+          material: "Waterproof PU 3000mm",
+          capacity: "8 – 12 Orang",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
+          includedGear: ["Unit Tenda Big Rose 8–12 Orang", "Karpet Dalam & Lampu"],
+          extraFacilities: [
+            "Paket Basic sudah bonus 2 kursi lipat",
+            "Free Bongkar Pasang khusus Camp Gerbang Raung (Paket VIP)",
+            "Free Mie Instan + Air Mineral + Coffee + Tea (Paket VIP)"
+          ],
+          customSpecs: [{ label: "Check-in / Check-out", value: "14.00 WIB / 12.00 WIB" }]
+        },
+        classes: [
+          {
+            id: "basic",
+            name: "Paket Basic",
+            highlight: "+ 2 Kursi Lipat",
+            image: "assets/images/tenda-big-rose.jpg",
+            price: 250000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Tenda Family muat 8–12 orang + Karpet + Lampu + 2 Kursi Lipat",
+            equipmentList: [
+              "Tenda Family muat 8–12 orang",
+              "Karpet dalam",
+              "Lampu tenda",
+              "2 kursi lipat"
+            ],
+            facilities: ["Belum termasuk biaya pasang tenda"]
+          },
+          {
+            id: "vip1",
+            name: "Paket VIP 1",
+            highlight: "Kasur 160 + Full Set",
+            image: "assets/images/tenda-big-rose.jpg",
+            price: 600000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "Kasur 160 + Bantal Selimut + Full Dapur & Meja Kursi",
+            equipmentList: [
+              "Tenda Family muat 8–12 orang + Karpet dalam",
+              "Kasur ukuran 160 + bantal + selimut",
+              "Lampu dalam dan luar + 2 kursi lipat + 1 meja",
+              "Cooler box + Water Container",
+              "Kompor + gas + wajan grill + Teflon + panci air",
+              "2 piring + 2 gelas + 1 mangkok + Sendok, garpu, sumpit",
+              "Spatula + capit + Tempat sampah + Sabun cuci piring"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          },
+          {
+            id: "vip2",
+            name: "Paket VIP 2",
+            highlight: "2 Kasur + Magicom + Kipas",
+            image: "assets/images/tenda-big-rose.jpg",
+            price: 700000,
+            duration: "Check-in 14.00 – Check-out 12.00",
+            specs: "2 Kasur (160 & 120) + 1 Meja Masak + Magic Com + Kipas Angin",
+            equipmentList: [
+              "Seluruh kelengkapan Paket VIP 1",
+              "Upgrade 2 Kasur ukuran 160 dan 120 + bantal + selimut",
+              "1 meja masak khusus",
+              "Magic Com + Kipas angin"
+            ],
+            facilities: [
+              "FREE Mie Instan + Air Mineral + Coffee + Tea",
+              "FREE Bongkar Pasang (Khusus Camp Gerbang Raung)"
+            ]
+          }
+        ]
+      },
+      {
+        id: "tenda-piknik-glamping",
+        name: "Tenda Piknik Glamping (Tidak Bermalam)",
+        category: "Tenda Piknik",
+        capacity: "2–4 Orang (Medium) / 6–8 Orang (Large)",
+        capacityMax: 8,
+        badge: "Day Trip",
+        featured: true,
+        image: "assets/images/piknik-party-seruni.jpg",
+        gallery: [
+          { src: "assets/images/tenda-seruni.jpg", caption: "Medium Piknik (Tipe Seruni) kapasitas 2–4 orang" },
+          { src: "assets/images/tenda-cempaka.jpg", caption: "Large Piknik (Peony, Kenanga, Tulip, Cempaka) 6–8 orang" }
+        ],
+        shortDescription:
+          "Tempat piknik rasa liburan di Gerbang Raung tanpa bermalam (08.00–16.00). Tersedia Medium (Tipe Seruni Rp 200rb) dan Large (Peony/Kenanga/Tulip/Cempaka Rp 250rb).",
+        fullDescription:
+          "Khusus tidak bermalam di lokasi Gerbang Raung (Check-in 08.00, Check-out 16.00). Sudah lengkap fasilitas Full Set berupa Kasur + Bantal, Peralatan Masak, serta Free Mie Instan, Coffee, Tea, dan 1 pcs Gas Portable.",
+        specs: {
+          dimensions: "Medium (Seruni) & Large (Peony / Kenanga / Tulip / Cempaka)",
+          material: "Waterproof PU 3000mm",
+          capacity: "2–4 Orang (Medium) / 6–8 Orang (Large)",
+          frame: "Double Layer Construction",
+          waterproof: "PU 3000mm",
+          weight: null,
+          includedGear: ["Kasur + Bantal", "Peralatan Masak"],
+          extraFacilities: [
+            "FREE Mie Instan, Coffee, Tea, dan Gas Portable 1 pcs",
+            "Lokasi: Gerbang Raung (Check-in 08.00 – Check-out 16.00)"
+          ],
+          customSpecs: [
+            { label: "Check-in / Check-out", value: "08.00 WIB / 16.00 WIB (Tidak Bermalam)" },
+            { label: "Pilihan Tipe Large", value: "Peony, Kenanga, Tulip, atau Cempaka" }
+          ]
+        },
+        classes: [
+          {
+            id: "piknik-medium",
+            name: "Medium Piknik (Seruni)",
+            highlight: "2–4 Orang",
+            image: "assets/images/tenda-seruni.jpg",
+            price: 200000,
+            duration: "Check-in 08.00 – Check-out 16.00",
+            specs: "Tenda Tipe Seruni (2–4 Orang) + Full Set Piknik",
+            equipmentList: [
+              "Tenda Glamping Tipe Seruni (2–4 orang)",
+              "Kasur + Bantal",
+              "Peralatan Masak"
+            ],
+            facilities: [
+              "FREE Mie Instan, Coffee, Tea, & Gas Portable 1 pcs",
+              "Lokasi: Gerbang Raung (tidak bermalam)"
+            ]
+          },
+          {
+            id: "piknik-large",
+            name: "Large Piknik (6–8 Orang)",
+            highlight: "Peony/Kenanga/Tulip/Cempaka",
+            image: "assets/images/tenda-cempaka.jpg",
+            price: 250000,
+            duration: "Check-in 08.00 – Check-out 16.00",
+            specs: "Tipe Peony / Kenanga / Tulip / Cempaka (6–8 Orang) + Full Set",
+            equipmentList: [
+              "Pilihan Tenda Tipe Peony, Kenanga, Tulip, atau Cempaka",
+              "Kasur + Bantal",
+              "Peralatan Masak"
+            ],
+            facilities: [
+              "FREE Mie Instan, Coffee, Tea, & Gas Portable 1 pcs",
+              "Lokasi: Gerbang Raung (tidak bermalam)"
+            ]
           }
         ]
       }
     ],
 
     /* ----------------------------------------------------------------------
-     * PERLENGKAPAN CAMPING TERPISAH (Dapat disewa satuan atau via paket)
+     * PAKET PARTY, PIKNIK PARTY & DOKUMENTASI (Dari Halaman 11, 13–16)
      * ---------------------------------------------------------------------- */
     equipment: [
       {
-        id: "gear-sleeping-bag-mummy",
-        name: "Sleeping Bag Thermal & Matras Set",
-        category: "Sleeping & Matras",
-        badge: "Populer",
+        id: "paket-piknik-party-seruni",
+        name: "Paket Piknik Party Seruni (Bermalam)",
+        category: "Tenda Party & Piknik",
+        badge: "Terlaris",
         featured: true,
-        image: "assets/images/gear-sleep.jpg",
-        gallery: [{ src: "assets/images/gear-sleep.jpg", caption: "Sleeping bag insulasi hangat & matras tebal" }],
-        price: 25000,
-        duration: "24 Jam (1 Malam)",
-        unit: "per paket tidur",
-        shortDescription: "Sleeping bag hangat berbahan insulasi lembut dipadukan dengan matras penahan dingin dari tanah.",
-        fullDescription: "Selalu dicuci dengan deterjen higienis setiap selesai sewa. Nyaman digunakan di suhu pegunungan 5°C–15°C serta mudah dikompresi ke dalam carrier.",
+        image: "assets/images/piknik-party-seruni.jpg",
+        gallery: [{ src: "assets/images/piknik-party-seruni.jpg", caption: "Set tenda lengkap + dekorasi piknik party di depan tenda" }],
+        price: 475000,
+        duration: "per malam",
+        unit: "Kapasitas 4 Orang",
+        shortDescription:
+          "Set tenda lengkap kapasitas 4 orang + perlengkapan tidur + peralatan dapur + dekorasi piknik party estetik di depan tenda.",
+        fullDescription:
+          "Suasana estetik & nyaman untuk merayakan momen spesial bersama orang tersayang. Sudah termasuk Free Air Mineral dan Free Bongkar Pasang khusus Paket Piknik Party.",
         specs: [
-          { label: "Suhu Nyaman", value: "5°C – 15°C" },
-          { label: "Bahan Luar", value: "Water-Repellent Nylon" },
-          { label: "Isian", value: "Hollow Fiber / Polar Fleece" },
-          { label: "Termasuk Dalam", value: "Premium Class & Exclusive Class" }
+          { label: "Tenda", value: "Kapasitas 4 Orang" },
+          { label: "Perlengkapan Tidur", value: "Kasur + Bantal + Selimut" },
+          { label: "Peralatan Dapur", value: "Kompor + Peralatan Masak & Makan" },
+          { label: "Dekorasi Piknik", value: "Alas Piknik + Bantal Hiasan + Lampu" },
+          { label: "Bonus & Layanan", value: "FREE Air Mineral + FREE Bongkar Pasang" }
         ]
       },
       {
-        id: "gear-camp-cot-pad",
-        name: "Bebinum Folding Camp Cot & Air Pad",
-        category: "Sleeping & Matras",
-        badge: "Rekomendasi",
+        id: "piknik-korean-small-party",
+        name: "Piknik Korean Small Party",
+        category: "Tenda Party & Piknik",
+        badge: "Estetik",
         featured: true,
-        image: "assets/images/gear-sleep.jpg",
-        gallery: [{ src: "assets/images/gear-sleep.jpg", caption: "Velbed lipat aluminium & matras self-inflating" }],
-        price: 55000,
-        duration: "24 Jam (1 Malam)",
-        unit: "per unit",
-        shortDescription: "Ranjang lipat outdoor kokoh dengan alas matras tebal agar tidur bebas lembap dan bebatuan.",
-        fullDescription: "Mengangkat posisi tidur dari permukaan tanah sehingga bebas dingin dan genangan. Rangka aluminium alloy mampu menahan beban hingga 130 kg.",
+        image: "assets/images/piknik-korean.jpg",
+        gallery: [{ src: "assets/images/piknik-korean.jpg", caption: "Konsep piknik ala Korea lengkap balon & dekorasi" }],
+        price: 150000,
+        duration: "per hari (09.00 – 16.00)",
+        unit: "Area Banyuwangi & Sekitarnya",
+        shortDescription:
+          "Konsep piknik ala Korea yang imut, estetik, dan berkesan untuk ulang tahun, date romantis, arisan, atau gathering.",
+        fullDescription:
+          "Lengkap set alat makan + properti foto aesthetic, dekorasi balon & backdrop, bantal & alas duduk nyaman, hingga music bluetooth dan hadiah kejutan. Free bongkar pasang untuk paket ini.",
         specs: [
-          { label: "Dimensi", value: "190 x 68 x 38 cm" },
-          { label: "Beban Maksimal", value: "130 kg" },
-          { label: "Rangka", value: "Aluminium Alloy 7075" },
-          { label: "Termasuk Dalam", value: "Exclusive Class" }
+          { label: "Waktu", value: "Check-in 09.00 Siang – Check-out 16.00 Sore" },
+          { label: "Fasilitas Utama", value: "Payung Picnic, Tikar Picnic, Set Alat Makan Lengkap" },
+          { label: "Dekorasi & Properti", value: "Dekorasi Estetik (Balon & Backdrop), Keranjang Picnic, Properti Foto" },
+          { label: "Tambahan", value: "Bantal & Alas Duduk, Hadiah Kejutan, Music Bluetooth" },
+          { label: "Area & Layanan", value: "Area Banyuwangi & Sekitarnya • FREE Bongkar Pasang" }
         ]
       },
       {
-        id: "gear-camp-living-set",
-        name: "Set Meja & Kursi Lipat Camp Living",
-        category: "Camp Living",
-        badge: "Unggulan",
+        id: "piknik-bali-party",
+        name: "Piknik Bali Party (Set Payung)",
+        category: "Tenda Party & Piknik",
+        badge: "Romantis",
         featured: true,
-        image: "assets/images/gear-living.jpg",
-        gallery: [{ src: "assets/images/gear-living.jpg", caption: "1 Meja aluminium hitam & 2 kursi lipat olive" }],
-        price: 45000,
-        duration: "24 Jam (1 Malam)",
-        unit: "per set (1 meja + 2 kursi)",
-        shortDescription: "Set meja roll-top aluminium matte-black dan dua kursi lipat ergonomis untuk bersantai di luar tenda.",
-        fullDescription: "Mudah dilipat dalam hitungan detik dan dilengkapi tas jinjing. Cocok untuk aktivitas makan bersama, seduh kopi, atau berkumpul di depan tenda.",
+        image: "assets/images/piknik-bali.jpg",
+        gallery: [{ src: "assets/images/piknik-bali.jpg", caption: "Set Payung Bali & Meja Kayu Low Table" }],
+        price: 175000,
+        duration: "per hari (09.00 – 16.00)",
+        unit: "Area Banyuwangi & Sekitarnya",
+        shortDescription:
+          "Piknik estetik ala Bali lengkap Payung Bali, meja kayu low table, dekorasi bunga & lilin, serta set alat makan lengkap.",
+        fullDescription:
+          "Cocok untuk piknik keluarga, date romantis, birthday party, arisan, maupun gathering teman di area Banyuwangi dan sekitarnya.",
         specs: [
-          { label: "Isi Paket", value: "1x Meja Lipat + 2x Kursi Lipat" },
-          { label: "Material Meja", value: "Anodized Aluminium Alloy" },
-          { label: "Kain Kursi", value: "600D Oxford Ripstop" },
-          { label: "Termasuk Dalam", value: "Premium Class & Exclusive Class" }
+          { label: "Waktu", value: "Check-in 09.00 Pagi – Check-out 16.00 Sore" },
+          { label: "Furnitur Utama", value: "Payung Bali, Meja Kayu Low Table, Bantal Duduk & Alas" },
+          { label: "Dekorasi & Makan", value: "Set Alat Makan Lengkap, Dekorasi Bunga & Lilin" },
+          { label: "Properti", value: "Keranjang Piknik & Properti Foto Estetik" },
+          { label: "Area Layanan", value: "Area Banyuwangi & Sekitarnya" }
         ]
       },
       {
-        id: "gear-lantern-led",
-        name: "Bebinum Warm Filament LED Lantern",
-        category: "Pencahayaan",
-        badge: "Populer",
+        id: "shelter-party",
+        name: "Shelter Party",
+        category: "Tenda Party & Piknik",
+        badge: "Acara Grup",
         featured: true,
-        image: "assets/images/gear-lantern.jpg",
-        gallery: [{ src: "assets/images/gear-lantern.jpg", caption: "Lentera LED amber dengan dimmer stepless" }],
-        price: 20000,
-        duration: "24 Jam (1 Malam)",
-        unit: "per unit",
-        shortDescription: "Lampu lentera outdoor bergaya klasik dengan cahaya amber hangat dan pengaturan terang stepless.",
-        fullDescription: "Menggunakan baterai isi ulang berkapasitas besar yang tahan hingga 24 jam mode redup. Tahan percikan air (IPX4) untuk penggunaan di teras maupun dalam tenda.",
+        image: "assets/images/shelter-party.jpg",
+        gallery: [{ src: "assets/images/shelter-party.jpg", caption: "Shelter Party estetik lengkap meja kursi & dekorasi" }],
+        price: 300000,
+        duration: "per hari (+ Sound & Mic 2 pcs: +Rp 100.000/hari)",
+        unit: "Paket Shelter",
+        shortDescription:
+          "Hadirkan momen spesial bersama orang tersayang dengan Shelter Party yang estetik, nyaman, dan lega. Tersedia add-on Sound & Mic 2 pcs.",
+        fullDescription:
+          "Ideal untuk perayaan ulang tahun, gathering komunitas, maupun jamuan outdoor bersama. Harga dasar Rp 300.000/hari; dapat ditambah Sound & Mic 2 pcs (+Rp 100.000/hari).",
         specs: [
-          { label: "Kecerahan", value: "20 – 350 Lumens (Dimmable)" },
-          { label: "Ketahanan Baterai", value: "8 – 24 Jam" },
-          { label: "Tahan Air", value: "IPX4 Splashproof" },
-          { label: "Termasuk Dalam", value: "Standard, Premium & Exclusive Class" }
+          { label: "Tarif Dasar Shelter", value: "Rp 300.000 / hari" },
+          { label: "Add-on Sound & Mic (2 pcs)", value: "+ Rp 100.000 / hari (Total Rp 400.000 / hari)" },
+          { label: "Nuansa", value: "Estetik & Nyaman untuk acara spesial / birthday / gathering" }
         ]
       },
       {
-        id: "gear-cooking-stove-set",
-        name: "Kompor Portable & Cooking Set Nesting",
-        category: "Memasak & Dapur",
-        badge: null,
+        id: "paket-dokumentasi-foto-video",
+        name: "Paket Dokumentasi Foto & Film Dokumenter",
+        category: "Dokumentasi & Lainnya",
+        badge: "Add-On Favorit",
+        featured: false,
+        image: "assets/images/paket-dokumentasi.jpg",
+        gallery: [{ src: "assets/images/paket-dokumentasi.jpg", caption: "Hasil dokumentasi foto estetik dan video dokumenter 1 menit" }],
+        price: 165000,
+        duration: "per paket acara",
+        unit: "10 Foto + Video 1 Menit",
+        shortDescription:
+          "Abadikan momen seru ulang tahun, anniversary, dan acara spesial lainnya dengan 10 foto estetik & video film dokumenter 1 menit.",
+        fullDescription:
+          "Cocok dipadukan dengan paket Glamping maupun Piknik Party. Hasil foto natural dan estetik ditambah video edit 1 menit yang juga di-upload di konten TikTok Bebinum Rental.",
+        specs: [
+          { label: "Output Foto", value: "10 file foto estetik dan natural" },
+          { label: "Output Video", value: "Video film dokumenter durasi 1 menit (sudah edit)" },
+          { label: "Publikasi", value: "Upload di konten TikTok Bebinum Rental" },
+          { label: "Cocok Untuk", value: "Ulang tahun, anniversary, dan acara spesial lainnya" }
+        ]
+      },
+      {
+        id: "kelengkapan-paket-vip-bebinum",
+        name: "Kelengkapan Fasilitas Dapur & Tidur (Termasuk di Paket VIP)",
+        category: "Dokumentasi & Lainnya",
+        badge: "Termasuk di VIP",
         featured: false,
         image: "assets/images/gear-living.jpg",
-        gallery: [{ src: "assets/images/gear-living.jpg", caption: "Paket dapur lapangan ringkas siap pakai" }],
-        price: 35000,
-        duration: "24 Jam (1 Malam)",
-        unit: "per set",
-        shortDescription: "Kompor portable tahan angin lengkap dengan panci nesting, penggorengan, dan ketel air untuk 2–4 orang.",
-        fullDescription: "Praktis untuk memasak makanan hangat maupun menyeduh kopi di alam bebas. Dibersihkan menyeluruh sebelum dan sesudah penyewaan.",
+        gallery: [
+          { src: "assets/images/gear-living.jpg", caption: "Meja & 2 kursi lipat camp living" },
+          { src: "assets/images/gear-sleep.jpg", caption: "Kasur, bantal, dan selimut bersih" }
+        ],
+        price: null,
+        duration: "Bundling Paket VIP 1 & VIP 2",
+        unit: "Termasuk Paket VIP",
+        shortDescription:
+          "Seluruh perlengkapan tidur, meja kursi, cooler box, water container, alat masak grill/teflon, hingga magicom & kipas angin tersedia di Paket VIP.",
+        fullDescription:
+          "Bebinum Rental menyediakan paket siap huni agar Anda tidak perlu repot membawa alat dari rumah. Hubungi Admin bila membutuhkan tambahan perlengkapan di luar paket standar.",
         specs: [
-          { label: "Isi Set", value: "Kompor Windproof + 2 Panci + 1 Pan + Ketel" },
-          { label: "Bahan Bakar", value: "Gas Kaleng Butane Portable" },
-          { label: "Kapasitas Masak", value: "2 – 4 Orang" },
-          { label: "Termasuk Dalam", value: "Exclusive Class" }
-        ]
-      },
-      {
-        id: "gear-flysheet-3x4",
-        name: "Flysheet Waterproof 3x4m + Tiang Tarpaulin",
-        category: "Memasak & Dapur",
-        badge: "Rekomendasi",
-        featured: false,
-        image: "assets/images/tent-alpine.jpg",
-        gallery: [{ src: "assets/images/tent-alpine.jpg", caption: "Perlindungan tambahan area teras & dapur camp" }],
-        price: 30000,
-        duration: "24 Jam (1 Malam)",
-        unit: "per set",
-        shortDescription: "Pelindung hujan dan panas matahari tambahan untuk ruang berkumpul atau area dapur luar tenda.",
-        fullDescription: "Dilengkapi 2 tiang lipat besi/alloy, pasak, serta tali pengencang sehingga dapat langsung didirikan sebagai kanopi di depan tenda.",
-        specs: [
-          { label: "Ukuran", value: "300 x 400 cm" },
-          { label: "Waterproof", value: "PU 3000mm Ripstop" },
-          { label: "Kelengkapan", value: "Flysheet + 2 Tiang 2m + 6 Pasak + Tali" },
-          { label: "Termasuk Dalam", value: "Opsional / Standard & Premium Tertentu" }
+          { label: "Perlengkapan Tidur", value: "Kasur (120 / 160 cm) + Bantal + Selimut + Karpet Dalam" },
+          { label: "Furnitur & Listrik", value: "2 Kursi Lipat, 1 Meja, Lampu Dalam/Luar (VIP 2: Meja Masak, Magicom, Kipas)" },
+          { label: "Dapur & Makan", value: "Cooler Box, Water Container, Kompor + Gas, Wajan Grill + Teflon + Panci Air" },
+          { label: "Alat Makan & Kebersihan", value: "2 Piring, 2 Gelas, 1 Mangkok, Sendok, Garpu, Sumpit, Spatula, Capit, Tempat Sampah, Sabun Cuci Piring" }
         ]
       }
     ]
